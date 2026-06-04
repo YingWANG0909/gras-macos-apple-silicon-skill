@@ -1,0 +1,7 @@
+interface:
+  display_name: "GRAS macOS Apple Silicon"
+  short_description: "Install and repair ESA GRAS on macOS"
+  default_prompt: "Use $gras-macos-apple-silicon to install or troubleshoot ESA GRAS with an isolated Geant4 10.7.p04 setup on macOS."
+
+policy:
+  allow_implicit_invocation: true
